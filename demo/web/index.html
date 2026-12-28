@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkforceIQ policy help (demo)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header>
+  <button type="button" id="brand">WorkforceIQ</button>
+  <button type="button" id="fresh" class="link">New question</button>
+  <div class="role">
+    <label for="role">My job</label>
+    <select id="role"></select>
+  </div>
+  <p class="notice"><strong>Demo</strong> for a fictional insurer.</p>
+</header>
+
+<main>
+  <section class="top">
+    <h1 id="heading">Check the policy before you act</h1>
+    <div id="talk" class="talk" aria-live="polite"></div>
+    <form id="form">
+      <label for="question" id="ask-label">What do you need to know?</label>
+      <div class="ask">
+        <textarea id="question" rows="1" placeholder="Type your question in English" required></textarea>
+        <button type="submit" id="send">Ask</button>
+      </div>
+      <p class="another">Moving on to something else? <button type="button" id="another" class="secondary">New question</button>
+        <span class="tip"><button type="button" aria-label="About New question" aria-describedby="tip-text">?</button>
+          <span id="tip-text" role="tooltip">For a new topic, press New question, so that earlier details do not affect the answer. For the same matter, keep typing in the box above.</span></span></p>
+    </form>
+    <svg class="street" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g id="street"></g>
+    </svg>
+  </section>
+  <section class="examples">
+    <h2 id="examples-title"></h2>
+    <ul id="examples"></ul>
+    <p id="examples-note">Picked because they worked well in earlier tests. They do not show how accurate the assistant is overall.</p>
+  </section>
+</main>
+
+<button type="button" id="chat-open">Chat</button>
+<section id="chat" role="dialog" aria-label="Chat" hidden>
+  <div class="chat-top">
+    <button type="button" data-mode="talk" aria-pressed="false">Small talk</button>
+    <button type="button" data-mode="business" aria-pressed="false">Business</button>
+    <button type="button" id="chat-close" class="link">Close</button>
+  </div>
+  <div id="chat-choose" class="chat-log">
+    <p><strong>What would you like to do?</strong></p>
+    <p>Press <strong>Small talk</strong> to chat freely with the model, in English or 中文.</p>
+    <p>Press <strong>Business</strong> to ask about company policy, in English. Answers list the policy sections.</p>
+  </div>
+  <div class="chat-note" data-for="talk" hidden>Small talk only. It does not check any policy.</div>
+  <div class="chat-note" data-for="business" hidden>
+    <label for="chat-role">My job</label>
+    <select id="chat-role"></select>
+    <span>English only for now. Answers can be wrong.</span>
+  </div>
+  <div id="log-talk" class="chat-log" aria-live="polite" hidden></div>
+  <div id="log-business" class="chat-log" aria-live="polite" hidden></div>
+  <form id="chat-form" hidden>
+    <div class="ask">
+      <textarea id="chat-text" rows="1" aria-label="Your message" required></textarea>
+      <button type="submit" id="chat-send">Send</button>
+    </div>
+    <button type="button" id="chat-new" class="link"></button>
+  </form>
+</section>
+
+<aside id="source" aria-labelledby="source-title" hidden>
+  <button type="button" id="close">Close</button>
+  <p id="source-ref"></p>
+  <h2 id="source-title" tabindex="-1"></h2>
+  <div id="source-text"></div>
+</aside>
+
+<footer>
+  <p id="reminder">Answers can be wrong. Check the policy and confirm with someone authorised before you act.</p>
+  <p>The job menu is a simulation, there is no login. Each job can read different policies. Changing the job starts a new conversation.</p>
+  <p id="about"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

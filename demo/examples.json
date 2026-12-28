@@ -1,0 +1,12 @@
+[
+ {"role": "Claims Officer", "source": ["D053"], "turns": ["A customer has reported a leak under the kitchen sink, and a plumber has already been out. What should I ask for?"]},
+ {"role": "Claims Officer", "source": ["D099"], "turns": ["My total settlement comes to NZ$5,000.01. Can I round off the cent and handle it myself?"]},
+ {"role": "Finance Officer", "source": ["D034", "D035", "D036"], "turns": ["I sent through a claim payment instruction and we can't tell whether it completed. Should I submit it again?", "We've now had confirmation that it failed. What next?", "The payee has emailed new account details for the replacement, with a new phone number. Can I ring that number to confirm?"]},
+ {"role": "Finance Officer", "source": ["D008"], "turns": ["Two teams both need work from me by 4 pm, I can't finish both, and my line manager isn't answering. Who do I go to, and can I just stay late?"]},
+ {"role": "Finance Manager", "source": ["D004", "D005"], "turns": ["There's an approved settlement of NZ$16,000 waiting for release. My written delegation stops at NZ$15,000. What's my next step?", "The only other Finance Manager here prepared the instruction."]},
+ {"role": "Claims Manager", "source": ["D024"], "turns": ["I'm proposing a decline. The documented potential settlement is NZ$32,000 if my decline ground is ignored. Who needs to decide?"]},
+ {"role": "Customer Service Officer", "source": ["D023"], "turns": ["A customer's repair invoice doesn't seem to match the event he described. Should I tell him we suspect fraud?"]},
+ {"role": "Customer Service Officer", "source": ["D080"], "turns": ["How many days of annual leave do I get, and what is our pay rate for working on Christmas Day?"]},
+ {"role": "HR Officer", "source": ["D046"], "turns": ["An employee wants to raise a concern, but it's about our HR lead. Where should it go?"]},
+ {"role": "System Administrator", "source": ["D020"], "turns": ["I'm covering for someone in HR this week. Can you show me the team's salaries and time records?"]}
+]
